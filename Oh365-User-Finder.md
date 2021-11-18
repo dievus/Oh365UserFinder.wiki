@@ -15,3 +15,4 @@ Oh365 User Finder includes the following functionality:
 * Output as .txt or .CSV files
 * Verbose mode that returns actual responses to the o365 service
 * Request throttling
+
