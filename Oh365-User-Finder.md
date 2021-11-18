@@ -1,8 +1,6 @@
 ### Introduction
 Welcome to the Oh365UserFinder wiki! This short guide will provide the information you need to use the Oh365 User Finder tool to it's full effect.
 
-![Oh365 User Finder](https://github.com/dievus/Oh365UserFinder/blob/main/images/Oh365UserFinder1.png)
-
 <p align="center">
   <img src="https://github.com/dievus/Oh365UserFinder/blob/main/images/Oh365UserFinder1.png" />
 </p>
