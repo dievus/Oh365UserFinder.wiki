@@ -47,3 +47,5 @@ Replacing domain_name with the target domain would provide a return value of "Na
     else:
 
         sys.exit()
+
+* `elif args.domain is not None:` - This 
