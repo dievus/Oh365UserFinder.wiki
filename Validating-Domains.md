@@ -19,19 +19,31 @@ Replacing domain_name with the target domain would provide a return value of "Na
 ### Under the Hood
 
 `    elif args.domain is not None:
+
         domain_name = args.domain
+
         print(f"[info] Checking if the {domain_name} exists...\n")
+
         url = (
             f"https://login.microsoftonline.com/getuserrealm.srf?login=user@{domain_name}")
+
         request = o365request.get(url)
+
         response = request.text
+
         valid_response = re.search('"NameSpaceType":"Managed",', response)
+
         if args.verbose:
             print(domain_name, request, response, valid_response)
+
         if valid_response:
             print(f"[success] The listed domain {domain_name} exists.")
+
         else:
             print(f"[info] The listed domain {domain_name} does not exist.")
+
         print(f'[info] Scan completed at {time.ctime()}')
+
     else:
+
         sys.exit()`
