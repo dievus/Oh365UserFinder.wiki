@@ -56,14 +56,14 @@ Replacing domain_name with the target domain would provide a return value of "Na
 
 * `request = o365request.get(url)` - Sets the request variable, which is a GET request to the URL listed in the url variable
 
-*`response = request.text` - Sets the response variable to the text output of the request variable
+* `response = request.text` - Sets the response variable to the text output of the request variable
 
-*`valid_response = re.search('"NameSpaceType":"Managed",', response) - Uses the Python regex library to determine if NameSpaceType:Managed is in the response, and sets the response output to valid_response.
+* `valid_response = re.search('"NameSpaceType":"Managed",', response) - Uses the Python regex library to determine if NameSpaceType:Managed is in the response, and sets the response output to valid_response.
 
-*`if args.verbose: print(domain_name, request, response, valid_response)` - Outputs the web request verbosely for debugging and inspection
+* `if args.verbose: print(domain_name, request, response, valid_response)` - Outputs the web request verbosely for debugging and inspection
 
-*`if valid_response: print(f"[success] The listed domain {domain_name} exists.")` - If valid_response contains NameSpaceType:Managed, prints the message to terminal.
+* `if valid_response: print(f"[success] The listed domain {domain_name} exists.")` - If valid_response contains NameSpaceType:Managed, prints the message to terminal.
 
-*`else: print(f"[info] The listed domain {domain_name} does not exist.")` - Prints the does not exist message if valid_response is false.
+* `else: print(f"[info] The listed domain {domain_name} does not exist.")` - Prints the does not exist message if valid_response is false.
 
-*`print(f'[info] Scan completed at {time.ctime()}')` - Prints the completion time.
+* `print(f'[info] Scan completed at {time.ctime()}')` - Prints the completion time.
