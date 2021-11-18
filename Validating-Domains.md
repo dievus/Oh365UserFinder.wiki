@@ -13,4 +13,5 @@ Replacing domain_name with the target domain would provide a return value of "Na
 ### Command Examples
 
 `python3 Oh365UserFinder.py -d mayorsec.com --verbose`
+
 `python3 Oh365UserFinder.py -d mayorsec.com`
