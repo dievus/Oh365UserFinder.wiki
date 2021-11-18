@@ -18,7 +18,7 @@ Replacing domain_name with the target domain would provide a return value of "Na
 
 ### Under the Hood
 
-`    elif args.domain is not None:
+    elif args.domain is not None:
 
         domain_name = args.domain
 
@@ -46,4 +46,4 @@ Replacing domain_name with the target domain would provide a return value of "Na
 
     else:
 
-        sys.exit()`
+        sys.exit()
